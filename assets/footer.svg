@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Let&#x27;s build something useful">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="ac2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#93c5fd"/><stop offset=".5" stop-color="#67e8f9"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+  </defs>
+  <style>.w1{animation:w 13s linear infinite}.w2{animation:w 17s linear infinite reverse}@keyframes w{to{transform:translateX(-600px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <clipPath id="r"><rect width="1200" height="200" rx="22"/></clipPath>
+  <g clip-path="url(#r)">
+  <rect width="1200" height="200" fill="url(#bg)"/>
+  <path class="w1" d="M0 140q150 -34 300 0t300 0q150 -34 300 0t300 0q150 -34 300 0t300 0q150 -34 300 0t300 0V200H0Z" fill="#3b82f6" fill-opacity=".35"/>
+  <path class="w2" d="M0 152q150 -28 300 0t300 0q150 -28 300 0t300 0q150 -28 300 0t300 0q150 -28 300 0t300 0V200H0Z" fill="#a78bfa" fill-opacity=".35"/>
+  <path class="w1" style="animation-duration:9s" d="M0 168q150 -20 300 0t300 0q150 -20 300 0t300 0q150 -20 300 0t300 0q150 -20 300 0t300 0V200H0Z" fill="#22d3ee" fill-opacity=".3"/>
+  <text x="600" y="72" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="url(#ac2)">Let&#x27;s build something useful</text>
+  <text x="600" y="106" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="19" font-weight="500" fill="#cbd5e1">Software engineering, AI agents and automation that solve real problems</text>
+  </g>
+</svg>

@@ -2,12 +2,6 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Muhammad Hamza: Full-Stack Software Engineer, React Native Developer, AI Automation Engineer" />
 
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=700&lines=Building+Intelligent+Software+Solutions;Full-Stack+Web+Application+Developer;React+Native+Mobile+App+Developer;AI+Agents+%26+Automation+Engineer;Turning+Business+Problems+Into+Technology+Solutions" alt="Building intelligent software solutions" />
-
-**I build web and mobile products, AI agents and the automations that connect them to real business operations.**
-
 <a href="https://muhammad-hamza.hswati517.chatgpt.site/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/muhammad-hamza-507761274"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
 <a href="mailto:hswati517@gmail.com"><img src="./assets/btn-email.svg" alt="Email" /></a>
@@ -23,6 +17,8 @@ I also run the systems underneath: Linux servers, virtualization, networks and h
 
 What interests me most is the business problem behind the code. I look at how a team works, find what slows it down, and build software or automation that fixes it. The same thinking drives my interest in building software businesses.
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## Core expertise
 
 <div align="center">
@@ -36,6 +32,8 @@ What interests me most is the business problem behind the code. I look at how a 
 
 </div>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## AI and automation engineering
 
 <img src="./assets/ai-automation-flow.svg" width="100%" alt="Messages arrive from WhatsApp, email and apps, AI agents handle them, a person reviews, and CRM, ERP, Shopify and databases are updated" />
@@ -48,39 +46,26 @@ This is the centre of my current work. I connect AI models to the tools a busine
 - **Workflow automation** for CRM, ERP and ecommerce operations
 - **Speech and content**, including speech-to-text with Whisper, Google and Azure
 
-**See it in code**
-
-| Project | What it does | Built with |
-|:--|:--|:--|
-| [Customer Success AI](https://github.com/Hamza123545/Hackathon_5_AI_customer-success) | Support agent that keeps one customer's context across email, WhatsApp and web, and escalates to a human | `OpenAI Agents SDK` `Gemini` `FastAPI` `Kafka` `pgvector` |
-| [AI Employee](https://github.com/Hamza123545/Hackathon-0_Ai-Employee) | A cloud agent watches messages and drafts replies, and a local agent acts only after approval | `Python` `MCP` `Playwright` `Odoo` `Next.js` |
-| [Todo: Five Phases](https://github.com/Hamza123545/Todo_giaic_five_phases) ([live](https://todo-giaic-five-phases.vercel.app)) | Task app you can run by chatting with an AI assistant, taken from CLI to Kubernetes | `Next.js` `FastAPI` `MCP` `Helm` `Dapr` |
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Featured projects
 
-### DeenSeed · [deenseed.com](https://deenseed.com)
+<div align="center">
 
-An online Quran education platform with live one-to-one classes. I work on student management, online learning workflows and AI-assisted marketing, along with the automation that keeps daily operations moving.
+<a href="https://deenseed.com"><img src="./assets/project-deenseed.svg" width="49%" alt="DeenSeed: online Quran education platform" /></a>
+<img src="./assets/project-qtm.svg" width="49%" alt="QTM: education management on web and mobile, built with React, React Native and .NET" />
+<a href="https://github.com/Hamza123545/Hackathon_5_AI_customer-success"><img src="./assets/project-customer-ai.svg" width="49%" alt="Customer Success AI: support agent across email, WhatsApp and web" /></a>
+<a href="https://github.com/Hamza123545/Hackathon-0_Ai-Employee"><img src="./assets/project-ai-employee.svg" width="49%" alt="AI Employee: cloud and local agents with human approval" /></a>
+<a href="https://marketplace-technical-foundation-comforty-n3p7.vercel.app"><img src="./assets/project-comforty.svg" width="49%" alt="Comforty Marketplace: furniture storefront with Next.js and Sanity" /></a>
+<img src="./assets/project-infrastructure.svg" width="49%" alt="Infrastructure: Proxmox, Linux, pfSense and MikroTik" />
 
-`EdTech` `Student management` `AI-assisted marketing` `Business automation`
+</div>
 
-### QTM · Education management platform
-
-A platform for managing students, guardians and learning progress, combining web applications, a React Native mobile app and backend systems. My work includes guardian panels, progress tracking, role-based access, phone number masking and automated code rotation.
-
-`React` `React Native` `.NET` `Role-based access` `REST APIs`
-
-### Comforty Marketplace · [Live demo](https://marketplace-technical-foundation-comforty-n3p7.vercel.app) · [Code](https://github.com/Hamza123545/Marketplace-Technical-Foundation--Comforty)
-
-A furniture storefront whose products are managed in a headless CMS. It includes product pages, cart, wishlist, checkout and product comparison in a responsive interface.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Sanity CMS`
-
-### Infrastructure and systems engineering
-
-The servers and networks behind the software. I manage Linux and dedicated servers, Proxmox virtualization, hosting, DNS and SSL, and secure office networks with pfSense, MikroTik and VLANs.
-
-`Proxmox VE` `Linux` `Docker` `pfSense` `MikroTik` `cPanel / WHM` `Plesk`
+- **[DeenSeed](https://deenseed.com)**: I work on student management, online learning workflows and AI-assisted marketing, along with the automation that supports daily operations.
+- **QTM**: My work includes guardian panels, progress tracking, role-based access, phone number masking and automated code rotation, plus a React Native mobile app.
+- **Customer Success AI** ([code](https://github.com/Hamza123545/Hackathon_5_AI_customer-success)): Searches a knowledge base, opens tickets and escalates to a person when needed.
+- **AI Employee** ([code](https://github.com/Hamza123545/Hackathon-0_Ai-Employee)): Watches messages and drafts replies in the cloud. A local agent acts only after approval.
+- **Comforty Marketplace** ([live](https://marketplace-technical-foundation-comforty-n3p7.vercel.app), [code](https://github.com/Hamza123545/Marketplace-Technical-Foundation--Comforty)): Responsive storefront with product pages, comparison, cart, wishlist and checkout.
 
 <details>
 <summary><b>More projects</b></summary>
@@ -88,6 +73,7 @@ The servers and networks behind the software. I manage Linux and dedicated serve
 
 | Project | What it does | Built with |
 |:--|:--|:--|
+| [Todo: Five Phases](https://github.com/Hamza123545/Todo_giaic_five_phases) ([live](https://todo-giaic-five-phases.vercel.app)) | Task app you can run by chatting with an AI assistant, taken from CLI to Kubernetes | `Next.js` `FastAPI` `MCP` `Helm` |
 | [Physical AI Textbook](https://github.com/Hamza123545/physical-ai-book) ([read online](https://hamza123545.github.io/physical-ai-book)) | Interactive robotics textbook with Python exercises that run in the browser, in English and Urdu | `Docusaurus` `TypeScript` `Pyodide` |
 | [EventSphere](https://github.com/Hamza123545/Event_Sphere_Managment) | Expo and trade show management with floor plans, sessions and real-time messaging | `React` `Express` `MongoDB` `Socket.io` |
 | [Health Advisor Agent](https://github.com/Hamza123545/Health_Advisor_Agent) | Wellness planner that hands off to nutrition and injury-support agents | `OpenAI Agents SDK` `SQLite` |
@@ -95,26 +81,31 @@ The servers and networks behind the software. I manage Linux and dedicated serve
 
 </details>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## Technology stack
 
-| | |
-|:--|:--|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind" height="40" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=react,ts,firebase,supabase" height="40" alt="React Native, TypeScript, Firebase, Supabase" /><br>`React Native` `Android` `iOS` |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,py,fastapi" height="40" alt="Node.js, Express, .NET, Python, FastAPI" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma" height="40" alt="PostgreSQL, MySQL, MongoDB, Prisma" /><br>`Microsoft SQL Server` `Sanity CMS` |
-| **AI** | `OpenAI API` `OpenAI Agents SDK` `MCP` `Claude` `Gemini` `Mistral` `Qwen` `Whisper` |
-| **Cloud** | <img src="https://skillicons.dev/icons?i=docker,vercel,linux" height="40" alt="Docker, Vercel, Linux" /><br>`VPS` `Dedicated servers` `cPanel / WHM` `Plesk` |
-| **Infrastructure** | `Proxmox VE` `pfSense` `MikroTik` `VLANs` `DNS` `SSL` |
-| **Integrations** | `Shopify` `ERP` `CRM` `WhatsApp` `LMS` |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,express,dotnet,py,fastapi&perline=10" alt="Next.js, React and React Native, TypeScript, JavaScript, Tailwind CSS, Node.js, Express, .NET, Python, FastAPI" />
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,firebase,supabase,docker,linux,vercel&perline=10" alt="PostgreSQL, MySQL, MongoDB, Prisma, Firebase, Supabase, Docker, Linux, Vercel" />
+
+<img src="./assets/stack.svg" width="100%" alt="AI, infrastructure and business systems I work with, including OpenAI Agents SDK, MCP, Claude, Gemini, Proxmox VE, pfSense, MikroTik, Shopify, CRM and ERP" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Professional journey
 
-**Engineering.** Full-stack web applications, backend APIs and React Native mobile apps, with a growing focus on AI agents and intelligent automation.
+**💻 Engineering.** Full-stack web applications, backend APIs and React Native mobile apps, with a growing focus on AI agents and intelligent automation.
 
-**IT operations.** Senior IT Executive at Dany Tech, managing servers, networks and self-hosted services while building business automations.
+**🖥️ IT operations.** Senior IT Executive at Dany Tech, managing servers, networks and self-hosted services while building business automations.
 
-**Entrepreneurship.** Involved in two software business initiatives, **AAHIN Technologies** and **Actoviz**. I'm interested in SaaS product development, AI-first business solutions and technology consulting.
+**🚀 Entrepreneurship.** Involved in two software business initiatives, **AAHIN Technologies** and **Actoviz**. I'm interested in SaaS product development, AI-first business solutions and technology consulting.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## GitHub statistics
 
@@ -129,8 +120,12 @@ The servers and networks behind the software. I manage Linux and dedicated serve
 
 </div>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## Connect with me
 
 Have a product to build or a process to automate? I'm open to freelance projects, technical collaborations and new product ideas.
 
 **Email:** [hswati517@gmail.com](mailto:hswati517@gmail.com) · **LinkedIn:** [muhammad-hamza](https://www.linkedin.com/in/muhammad-hamza-507761274) · **Portfolio:** [View my work](https://muhammad-hamza.hswati517.chatgpt.site/)
+
+<img src="./assets/footer.svg" width="100%" alt="Let's build something useful" />

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="222" viewBox="0 0 1200 222" role="img" aria-label="AI: OpenAI Agents SDK, OpenAI API, MCP, Claude, Gemini, Mistral, Qwen, Whisper. Infrastructure: Proxmox VE, pfSense, MikroTik, VLANs, DNS and SSL, cPanel, Plesk, VPS. Business systems: Shopify, WhatsApp, CRM, ERP, LMS, Sanity CMS, SQL Server, REST APIs">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    
+  </defs>
+  <rect x="2" y="2" width="388" height="218" rx="18" fill="url(#bg)" stroke="#a78bfa" stroke-opacity=".5" stroke-width="2"/>
+  <text x="24" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#a78bfa" letter-spacing="1">AI &amp; AGENTS</text>
+  <rect x="22" y="62" width="200" height="38" rx="19" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="122" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">OpenAI Agents SDK</text>
+  <rect x="231" y="62" width="130" height="38" rx="19" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="296" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">OpenAI API</text>
+  <rect x="22" y="110" width="60" height="38" rx="19" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="52" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">MCP</text>
+  <rect x="91" y="110" width="90" height="38" rx="19" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="136" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Claude</text>
+  <rect x="190" y="110" width="90" height="38" rx="19" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="235" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Gemini</text>
+  <rect x="22" y="158" width="100" height="38" rx="19" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="72" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Mistral</text>
+  <rect x="131" y="158" width="70" height="38" rx="19" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="166" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Qwen</text>
+  <rect x="210" y="158" width="100" height="38" rx="19" fill="#a78bfa" fill-opacity=".12"/>
+  <text x="260" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Whisper</text>
+  <rect x="406" y="2" width="388" height="218" rx="18" fill="url(#bg)" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2"/>
+  <text x="428" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#22d3ee" letter-spacing="1">INFRASTRUCTURE</text>
+  <rect x="426" y="62" width="130" height="38" rx="19" fill="#22d3ee" fill-opacity=".12"/>
+  <text x="491" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Proxmox VE</text>
+  <rect x="565" y="62" width="100" height="38" rx="19" fill="#22d3ee" fill-opacity=".12"/>
+  <text x="615" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">pfSense</text>
+  <rect x="426" y="110" width="110" height="38" rx="19" fill="#22d3ee" fill-opacity=".12"/>
+  <text x="481" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">MikroTik</text>
+  <rect x="545" y="110" width="80" height="38" rx="19" fill="#22d3ee" fill-opacity=".12"/>
+  <text x="585" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">VLANs</text>
+  <rect x="634" y="110" width="120" height="38" rx="19" fill="#22d3ee" fill-opacity=".12"/>
+  <text x="694" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">DNS &amp; SSL</text>
+  <rect x="426" y="158" width="150" height="38" rx="19" fill="#22d3ee" fill-opacity=".12"/>
+  <text x="501" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">cPanel / WHM</text>
+  <rect x="585" y="158" width="80" height="38" rx="19" fill="#22d3ee" fill-opacity=".12"/>
+  <text x="625" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Plesk</text>
+  <rect x="674" y="158" width="60" height="38" rx="19" fill="#22d3ee" fill-opacity=".12"/>
+  <text x="704" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">VPS</text>
+  <rect x="810" y="2" width="388" height="218" rx="18" fill="url(#bg)" stroke="#34d399" stroke-opacity=".5" stroke-width="2"/>
+  <text x="832" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#34d399" letter-spacing="1">BUSINESS SYSTEMS</text>
+  <rect x="830" y="62" width="100" height="38" rx="19" fill="#34d399" fill-opacity=".12"/>
+  <text x="880" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Shopify</text>
+  <rect x="939" y="62" width="110" height="38" rx="19" fill="#34d399" fill-opacity=".12"/>
+  <text x="994" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">WhatsApp</text>
+  <rect x="1058" y="62" width="60" height="38" rx="19" fill="#34d399" fill-opacity=".12"/>
+  <text x="1088" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">CRM</text>
+  <rect x="830" y="110" width="60" height="38" rx="19" fill="#34d399" fill-opacity=".12"/>
+  <text x="860" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">ERP</text>
+  <rect x="899" y="110" width="60" height="38" rx="19" fill="#34d399" fill-opacity=".12"/>
+  <text x="929" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">LMS</text>
+  <rect x="968" y="110" width="130" height="38" rx="19" fill="#34d399" fill-opacity=".12"/>
+  <text x="1033" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">Sanity CMS</text>
+  <rect x="830" y="158" width="130" height="38" rx="19" fill="#34d399" fill-opacity=".12"/>
+  <text x="895" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">SQL Server</text>
+  <rect x="969" y="158" width="120" height="38" rx="19" fill="#34d399" fill-opacity=".12"/>
+  <text x="1029" y="183" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#f1f5f9">REST APIs</text>
+</svg>

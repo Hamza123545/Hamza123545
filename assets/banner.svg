@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Muhammad Hamza, full-stack software engineer building web, mobile and AI automation">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".6" stop-color="#3b82f6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="g" cx=".9" cy=".3" r=".7"><stop offset="0" stop-color="#1e3a8a" stop-opacity=".55"/><stop offset="1" stop-color="#0a0f1e" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+  <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}.w{animation:w 12s ease-in-out infinite alternate}@keyframes w{to{transform:translateY(-16px)}}@media (prefers-reduced-motion:reduce){.w{animation:none}}</style>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="300" fill="#0a0f1e"/>
+    <rect width="1200" height="300" fill="url(#g)"/>
+    <g class="w" fill="none" stroke="url(#l)" stroke-width="1.5">
+      <path opacity="0.25" d="M560 330C760 300 860 290 1220 250"/>
+      <path opacity="0.33" d="M560 322C760 294 860 260 1220 224"/>
+      <path opacity="0.4" d="M560 314C760 288 860 230 1220 198"/>
+      <path opacity="0.47" d="M560 306C760 282 860 200 1220 172"/>
+      <path opacity="0.55" d="M560 298C760 276 860 170 1220 146"/>
+      <path opacity="0.62" d="M560 290C760 270 860 140 1220 120"/>
+      <path opacity="0.7" d="M560 282C760 264 860 110 1220 94"/>
+      <path opacity="0.78" d="M560 274C760 258 860 80 1220 68"/>
+      <path opacity="0.85" d="M560 266C760 252 860 50 1220 42"/>
+      <path opacity="0.92" d="M560 258C760 246 860 20 1220 16"/>
+    </g>
+    <text x="64" y="138" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#f8fafc">Muhammad Hamza</text>
+    <text x="66" y="184" font-size="26" fill="#cbd5e1">Full-stack software engineer</text>
+    <text x="66" y="222" font-size="22" fill="#7dd3fc">Web, mobile and AI automation</text>
+  </g>
+</svg>

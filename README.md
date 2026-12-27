@@ -1,407 +1,136 @@
 <div align="center">
 
+<img src="./assets/hero.svg" width="100%" alt="Muhammad Hamza: Full-Stack Software Engineer, React Native Developer, AI Automation Engineer" />
+
 <br><br>
 
-# Muhammad Hamza
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=700&lines=Building+Intelligent+Software+Solutions;Full-Stack+Web+Application+Developer;React+Native+Mobile+App+Developer;AI+Agents+%26+Automation+Engineer;Turning+Business+Problems+Into+Technology+Solutions" alt="Building intelligent software solutions" />
 
-### Cloud-Native Developer & AI Engineer
+**I build web and mobile products, AI agents and the automations that connect them to real business operations.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&repeat=true&width=700&lines=Building+Intelligent+Cloud+Systems;Architecting+Scalable+Solutions;Creating+AI-Powered+Applications" alt="Typing SVG" />
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hamza-507761274)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hswati517@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://new-protfolio-blush.vercel.app)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/hamzaswati782)
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<a href="https://muhammad-hamza.hswati517.chatgpt.site/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/muhammad-hamza-507761274"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:hswati517@gmail.com"><img src="./assets/btn-email.svg" alt="Email" /></a>
+<a href="https://x.com/hamzaswati782"><img src="./assets/btn-x.svg" alt="X" /></a>
 
 </div>
 
-<br>
+## About me
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+I'm a full-stack software engineer from Karachi, Pakistan. I build web applications with Next.js and .NET, cross-platform mobile apps with React Native, and AI agents that take repetitive work off people's hands.
 
-## About Me
+I also run the systems underneath: Linux servers, virtualization, networks and hosting. That means I can take a product from the first screen to the server it runs on.
 
-Full Stack Cloud-Native Developer and AI Engineer from Pakistan, specializing in building scalable, intelligent applications that leverage modern cloud infrastructure and artificial intelligence.
+What interests me most is the business problem behind the code. I look at how a team works, find what slows it down, and build software or automation that fixes it. The same thinking drives my interest in building software businesses.
 
-<br>
-
-## Current Focus
-
-**AI-Powered Cloud Applications**  
-Building intelligent systems with cloud-native architecture
-
-**Serverless Architecture & Microservices**  
-Designing scalable, event-driven distributed systems
-
-**AI Agent Development & Orchestration**  
-Creating autonomous agents with LangChain and OpenAI SDK
-
-**Physical AI & Edge Computing**  
-Exploring AI at the edge with real-world applications
-
-<br clear="right"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## Core Expertise
+## Core expertise
 
 <div align="center">
 
-<table>
-<tr>
-<td width="25%" align="center" valign="top">
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="65" height="65" />
-<br><br>
-<strong>Cloud-Native Development</strong>
-<br><br>
-<sub>
-• Serverless architecture<br>
-• Microservices design<br>
-• API-first development<br>
-• Event-driven systems
-</sub>
-</td>
-
-<td width="25%" align="center" valign="top">
-<img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
-<br><br>
-<strong>Full-Stack Engineering</strong>
-<br><br>
-<sub>
-• Next.js 16 App Router<br>
-• FastAPI async patterns<br>
-• PostgreSQL optimization<br>
-• Real-time applications
-</sub>
-</td>
-
-<td width="25%" align="center" valign="top">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
-<br><br>
-<strong>AI/ML Integration</strong>
-<br><br>
-<sub>
-• OpenAI Agents SDK<br>
-• LangChain orchestration<br>
-• Model Context Protocol<br>
-• NLP solutions
-</sub>
-</td>
-
-<td width="25%" align="center" valign="top">
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
-<br><br>
-<strong>DevOps & Automation</strong>
-<br><br>
-<sub>
-• Docker containerization<br>
-• CI/CD pipelines<br>
-• GitHub Actions<br>
-• Infrastructure as Code
-</sub>
-</td>
-</tr>
-</table>
+<img src="./assets/card-web.svg" width="49%" alt="Web Development: Next.js, React and TypeScript apps, from interface to deployment" />
+<img src="./assets/card-mobile.svg" width="49%" alt="Mobile Development: cross-platform Android and iOS apps with React Native" />
+<img src="./assets/card-ai.svg" width="49%" alt="AI Engineering: agents, multi-agent systems and MCP with OpenAI, Claude and Gemini" />
+<img src="./assets/card-automation.svg" width="49%" alt="Business Automation: WhatsApp, CRM and ERP workflows that remove repetitive work" />
+<img src="./assets/card-backend.svg" width="49%" alt="Backend Engineering: APIs, authentication and databases with .NET, FastAPI and Node.js" />
+<img src="./assets/card-infrastructure.svg" width="49%" alt="Cloud and Infrastructure: Linux, Docker, Proxmox, pfSense and MikroTik" />
 
 </div>
 
+## AI and automation engineering
+
+<img src="./assets/ai-automation-flow.svg" width="100%" alt="Messages arrive from WhatsApp, email and apps, AI agents handle them, a person reviews, and CRM, ERP, Shopify and databases are updated" />
+
+This is the centre of my current work. I connect AI models to the tools a business already uses, so an agent can read a message, look up the right data, and prepare the next step. People stay in control of the actions that matter.
+
+- **AI agents and multi-agent systems** built with the OpenAI Agents SDK, Claude and Gemini
+- **MCP integrations** that give agents safe access to business tools and data
+- **AI customer support** across WhatsApp, email and web, with handoff to a human
+- **Workflow automation** for CRM, ERP and ecommerce operations
+- **Speech and content**, including speech-to-text with Whisper, Google and Azure
+
+**See it in code**
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [Customer Success AI](https://github.com/Hamza123545/Hackathon_5_AI_customer-success) | Support agent that keeps one customer's context across email, WhatsApp and web, and escalates to a human | `OpenAI Agents SDK` `Gemini` `FastAPI` `Kafka` `pgvector` |
+| [AI Employee](https://github.com/Hamza123545/Hackathon-0_Ai-Employee) | A cloud agent watches messages and drafts replies, and a local agent acts only after approval | `Python` `MCP` `Playwright` `Odoo` `Next.js` |
+| [Todo: Five Phases](https://github.com/Hamza123545/Todo_giaic_five_phases) ([live](https://todo-giaic-five-phases.vercel.app)) | Task app you can run by chatting with an AI assistant, taken from CLI to Kubernetes | `Next.js` `FastAPI` `MCP` `Helm` `Dapr` |
+
+## Featured projects
+
+### DeenSeed · [deenseed.com](https://deenseed.com)
+
+An online Quran education platform with live one-to-one classes. I work on student management, online learning workflows and AI-assisted marketing, along with the automation that keeps daily operations moving.
+
+`EdTech` `Student management` `AI-assisted marketing` `Business automation`
+
+### QTM · Education management platform
+
+A platform for managing students, guardians and learning progress, combining web applications, a React Native mobile app and backend systems. My work includes guardian panels, progress tracking, role-based access, phone number masking and automated code rotation.
+
+`React` `React Native` `.NET` `Role-based access` `REST APIs`
+
+### Comforty Marketplace · [Live demo](https://marketplace-technical-foundation-comforty-n3p7.vercel.app) · [Code](https://github.com/Hamza123545/Marketplace-Technical-Foundation--Comforty)
+
+A furniture storefront whose products are managed in a headless CMS. It includes product pages, cart, wishlist, checkout and product comparison in a responsive interface.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Sanity CMS`
+
+### Infrastructure and systems engineering
+
+The servers and networks behind the software. I manage Linux and dedicated servers, Proxmox virtualization, hosting, DNS and SSL, and secure office networks with pfSense, MikroTik and VLANs.
+
+`Proxmox VE` `Linux` `Docker` `pfSense` `MikroTik` `cPanel / WHM` `Plesk`
+
+<details>
+<summary><b>More projects</b></summary>
 <br>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## Open For Opportunities
-
-<div align="center">
-
-<table>
-<tr>
-<td width="33%" align="center">
-<img src="https://img.icons8.com/3d-fluency/94/briefcase.png" width="60"/>
-<br><br>
-<strong>Freelance Projects</strong>
-<br><br>
-<sub>Available for contract work and consulting</sub>
-</td>
-
-<td width="33%" align="center">
-<img src="https://img.icons8.com/3d-fluency/94/handshake.png" width="60"/>
-<br><br>
-<strong>Technical Collaborations</strong>
-<br><br>
-<sub>Open to partnerships and joint ventures</sub>
-</td>
-
-<td width="34%" align="center">
-<img src="https://img.icons8.com/3d-fluency/94/github.png" width="60"/>
-<br><br>
-<strong>Open Source</strong>
-<br><br>
-<sub>Active contributor to the community</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## Tech Stack
-
-<details open>
-<summary><b>Languages & Frameworks</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [Physical AI Textbook](https://github.com/Hamza123545/physical-ai-book) ([read online](https://hamza123545.github.io/physical-ai-book)) | Interactive robotics textbook with Python exercises that run in the browser, in English and Urdu | `Docusaurus` `TypeScript` `Pyodide` |
+| [EventSphere](https://github.com/Hamza123545/Event_Sphere_Managment) | Expo and trade show management with floor plans, sessions and real-time messaging | `React` `Express` `MongoDB` `Socket.io` |
+| [Health Advisor Agent](https://github.com/Hamza123545/Health_Advisor_Agent) | Wellness planner that hands off to nutrition and injury-support agents | `OpenAI Agents SDK` `SQLite` |
+| [FastAPI Auth Guide](https://github.com/Hamza123545/How-to-use-Better-auth-with-Python-Fast-Api) | Step-by-step JWT login, role-based access and rate limiting | `FastAPI` `JWT` |
 
 </details>
 
-<details open>
-<summary><b>Cloud & Infrastructure</b></summary>
-<br>
+## Technology stack
 
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+| | |
+|:--|:--|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind" height="40" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=react,ts,firebase,supabase" height="40" alt="React Native, TypeScript, Firebase, Supabase" /><br>`React Native` `Android` `iOS` |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,py,fastapi" height="40" alt="Node.js, Express, .NET, Python, FastAPI" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma" height="40" alt="PostgreSQL, MySQL, MongoDB, Prisma" /><br>`Microsoft SQL Server` `Sanity CMS` |
+| **AI** | `OpenAI API` `OpenAI Agents SDK` `MCP` `Claude` `Gemini` `Mistral` `Qwen` `Whisper` |
+| **Cloud** | <img src="https://skillicons.dev/icons?i=docker,vercel,linux" height="40" alt="Docker, Vercel, Linux" /><br>`VPS` `Dedicated servers` `cPanel / WHM` `Plesk` |
+| **Infrastructure** | `Proxmox VE` `pfSense` `MikroTik` `VLANs` `DNS` `SSL` |
+| **Integrations** | `Shopify` `ERP` `CRM` `WhatsApp` `LMS` |
 
-</details>
+## Professional journey
 
-<details open>
-<summary><b>AI & Machine Learning</b></summary>
-<br>
+**Engineering.** Full-stack web applications, backend APIs and React Native mobile apps, with a growing focus on AI agents and intelligent automation.
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+**IT operations.** Senior IT Executive at Dany Tech, managing servers, networks and self-hosted services while building business automations.
 
-</details>
+**Entrepreneurship.** Involved in two software business initiatives, **AAHIN Technologies** and **Actoviz**. I'm interested in SaaS product development, AI-first business solutions and technology consulting.
 
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## Featured Projects
+## GitHub statistics
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hamza123545&theme=tokyonight" width="49%" alt="GitHub profile stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hamza123545&theme=tokyonight" width="49%" alt="Top languages by repository" />
 
-<h3 align="center">Todo Five Phases</h3>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=Hamza123545&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-<div align="center">
-
-[![View Demo](https://img.shields.io/badge/View_Demo-667eea?style=for-the-badge&logo=vercel&logoColor=white)](https://todo-giaic-five-phases.vercel.app)
-[![View Code](https://img.shields.io/badge/View_Code-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hamza123545/Todo_giaic_five_phases)
-
-<p><strong>Enterprise Task Management with AI</strong></p>
-
-Full-stack cloud-native application with AI chatbot integration, demonstrating modern serverless architecture.
-
-`Next.js 16` `FastAPI` `PostgreSQL` `OpenAI` `Better Auth`
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hamza123545&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 
 </div>
 
-</td>
-<td width="50%">
+## Connect with me
 
-<h3 align="center">Physical AI Book Platform</h3>
+Have a product to build or a process to automate? I'm open to freelance projects, technical collaborations and new product ideas.
 
-<div align="center">
-
-[![View Site](https://img.shields.io/badge/View_Site-764ba2?style=for-the-badge&logo=github&logoColor=white)](https://hamza123545.github.io/physical-ai-book)
-[![View Code](https://img.shields.io/badge/View_Code-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hamza123545/physical-ai-book)
-
-<p><strong>Interactive Learning Platform</strong></p>
-
-Modern documentation platform for Physical AI concepts with responsive design and fast performance.
-
-`TypeScript` `Next.js` `GitHub Pages`
-
-</div>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-<h3 align="center">Better Auth + FastAPI</h3>
-
-<div align="center">
-
-[![View Code](https://img.shields.io/badge/View_Code-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hamza123545/How-to-use-Better-auth-with-Python-Fast-Api)
-
-<p><strong>Modern Authentication Architecture</strong></p>
-
-Complete authentication solution integrating Better Auth with Python FastAPI backend.
-
-`Better Auth` `FastAPI` `JWT` `SQLModel`
-
-</div>
-
-</td>
-<td width="50%">
-
-<h3 align="center">Secure Encryption System</h3>
-
-<div align="center">
-
-[![View App](https://img.shields.io/badge/View_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://secure-data-encryption-system-rpf9v4gfbhh7uu8rtpx2cq.streamlit.app/)
-[![View Code](https://img.shields.io/badge/View_Code-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hamza123545/Secure-Data-Encryption-System)
-
-<p><strong>Cloud Encryption Application</strong></p>
-
-Production-ready encryption/decryption system with AES-256 and modern web interface.
-
-`Python` `Streamlit` `Cryptography`
-
-</div>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br>
-
-<div align="center">
-
-**AI Agent Portfolio**
-
-| Project | Description | Tech Stack |
-|:--------|:------------|:-----------|
-| **[Smart Student Agent](https://github.com/Hamza123545/Smart_Student_Agent)** | AI academic assistant with Q&A and study tips | `OpenAI Agents SDK` `Chainlit` `Python` |
-| **[Health Advisor Agent](https://github.com/Hamza123545/Health_Advisor_Agent)** | Intelligent health recommendations system | `Python` `AI/ML` `NLP` |
-| **[Practice Agents](https://github.com/Hamza123545/Practice-Agents)** | Multi-agent orchestration experiments | `Python` `OpenAI SDK` `Agents` |
-| **[E-Commerce Chatbot](https://github.com/Hamza123545/Chatbot-Online-assistant-)** | Smart shopping assistant with NLP | `Python` `NLP` `Conversational AI` |
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/Hamza123545">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hamza123545&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=667eea&icon_color=667eea&text_color=ffffff&border_color=667eea&include_all_commits=true&count_private=true"/>
-</a>
-<a href="https://github.com/Hamza123545">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com?user=Hamza123545&theme=tokyonight&background=0d1117&border=667eea&stroke=667eea&ring=667eea&fire=ff6e6e&currStreakLabel=667eea"/>
-</a>
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/Hamza123545">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza123545&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=667eea&text_color=ffffff&border_color=667eea&langs_count=8"/>
-</a>
-<a href="https://github.com/Hamza123545">
-  <img width="49%" src="https://github-contributor-stats.vercel.app/api?username=Hamza123545&limit=5&theme=tokyonight&bg_color=0d1117&title_color=667eea&text_color=ffffff&border_color=667eea"/>
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hamza123545&custom_title=Contribution%20Graph&bg_color=0d1117&color=667eea&line=667eea&point=ffffff&area_color=667eea&area=true&height=300" width="100%"/>
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## Let's Connect
-
-<div align="center">
-
-**I'm always open to discussing new projects, creative ideas, or opportunities to collaborate.**
-
-<br>
-
-<table>
-<tr>
-<td align="center" width="25%">
-<a href="https://www.linkedin.com/in/muhammad-hamza-507761274">
-<img src="https://img.icons8.com/fluency/96/linkedin.png" width="80"/>
-<br><strong>LinkedIn</strong>
-<br><sub>Professional Network</sub>
-</a>
-</td>
-<td align="center" width="25%">
-<a href="mailto:hswati517@gmail.com">
-<img src="https://img.icons8.com/fluency/96/gmail.png" width="80"/>
-<br><strong>Email</strong>
-<br><sub>Direct Contact</sub>
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://new-protfolio-blush.vercel.app">
-<img src="https://img.icons8.com/fluency/96/domain.png" width="80"/>
-<br><strong>Portfolio</strong>
-<br><sub>View My Work</sub>
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://twitter.com/hamzaswati782">
-<img src="https://img.icons8.com/fluency/96/twitter.png" width="80"/>
-<br><strong>Twitter</strong>
-<br><sub>Follow Updates</sub>
-</a>
-</td>
-</tr>
-</table>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer"/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Hamza123545&label=Profile%20Views&color=667eea&style=for-the-badge)
-
-<br>
-
-**Building scalable cloud-native solutions powered by artificial intelligence**
-
-</div>
+**Email:** [hswati517@gmail.com](mailto:hswati517@gmail.com) · **LinkedIn:** [muhammad-hamza](https://www.linkedin.com/in/muhammad-hamza-507761274) · **Portfolio:** [View my work](https://muhammad-hamza.hswati517.chatgpt.site/)
